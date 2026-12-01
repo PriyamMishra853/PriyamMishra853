@@ -188,13 +188,13 @@ flowchart LR
 <!-- LIVE:START -->
 | What I've been up to | When |
 |:--|--:|
-| 🔨 Shipped code to [**xlr8**](https://github.com/Unfilteredengineers123/xlr8) | <sub>8d ago</sub> |
-| 🔨 Shipped code to [**RURALAI-**](https://github.com/PriyamMishra853/RURALAI-) | <sub>8d ago</sub> |
-| 🔨 Shipped code to [**deds-exam**](https://github.com/PriyamMishra853/deds-exam) | <sub>11d ago</sub> |
-| 🔨 Shipped code to [**YounifyAI-**](https://github.com/PriyamMishra853/YounifyAI-) | <sub>17d ago</sub> |
-| 🔨 Shipped code to [**IBMBOB26-24hHackathonProduct-**](https://github.com/PriyamMishra853/IBMBOB26-24hHackathonProduct-) | <sub>20d ago</sub> |
+| 🔨 Shipped code to [**xlr8**](https://github.com/Unfilteredengineers123/xlr8) | <sub>9d ago</sub> |
+| 🔨 Shipped code to [**RURALAI-**](https://github.com/PriyamMishra853/RURALAI-) | <sub>9d ago</sub> |
+| 🔨 Shipped code to [**deds-exam**](https://github.com/PriyamMishra853/deds-exam) | <sub>12d ago</sub> |
+| 🔨 Shipped code to [**YounifyAI-**](https://github.com/PriyamMishra853/YounifyAI-) | <sub>18d ago</sub> |
+| 🔨 Shipped code to [**IBMBOB26-24hHackathonProduct-**](https://github.com/PriyamMishra853/IBMBOB26-24hHackathonProduct-) | <sub>21d ago</sub> |
 
-<sub>🤖 This section updates itself every 6 hours · last sync 30 Nov 2026, 07:51 UTC</sub>
+<sub>🤖 This section updates itself every 6 hours · last sync 01 Dec 2026, 01:45 UTC</sub>
 <!-- LIVE:END -->
 
 ## 📊 GitHub Stats
