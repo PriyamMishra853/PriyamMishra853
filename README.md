@@ -188,14 +188,14 @@ flowchart LR
 <!-- LIVE:START -->
 | What I've been up to | When |
 |:--|--:|
-| 🔨 Shipped code to [**codeastra**](https://github.com/Ashish42-droid/codeastra) | <sub>22h ago</sub> |
-| 🔨 Shipped code to [**Snitch-MDI**](https://github.com/PriyamMishra853/Snitch-MDI) | <sub>3d ago</sub> |
-| 🔨 Shipped code to [**xlr8**](https://github.com/Unfilteredengineers123/xlr8) | <sub>21d ago</sub> |
-| 🔨 Shipped code to [**RURALAI-**](https://github.com/PriyamMishra853/RURALAI-) | <sub>21d ago</sub> |
-| 🔨 Shipped code to [**deds-exam**](https://github.com/PriyamMishra853/deds-exam) | <sub>24d ago</sub> |
-| 🔨 Shipped code to [**YounifyAI-**](https://github.com/PriyamMishra853/YounifyAI-) | <sub>30d ago</sub> |
+| 🔨 Shipped code to [**codeastra**](https://github.com/Ashish42-droid/codeastra) | <sub>2h ago</sub> |
+| 🔨 Shipped code to [**Snitch-MDI**](https://github.com/PriyamMishra853/Snitch-MDI) | <sub>4d ago</sub> |
+| 🔨 Shipped code to [**xlr8**](https://github.com/Unfilteredengineers123/xlr8) | <sub>22d ago</sub> |
+| 🔨 Shipped code to [**RURALAI-**](https://github.com/PriyamMishra853/RURALAI-) | <sub>22d ago</sub> |
+| 🔨 Shipped code to [**deds-exam**](https://github.com/PriyamMishra853/deds-exam) | <sub>25d ago</sub> |
+| 🔨 Shipped code to [**YounifyAI-**](https://github.com/PriyamMishra853/YounifyAI-) | <sub>31d ago</sub> |
 
-<sub>🤖 This section updates itself every 6 hours · last sync 13 Dec 2026, 04:16 UTC</sub>
+<sub>🤖 This section updates itself every 6 hours · last sync 13 Dec 2026, 21:17 UTC</sub>
 <!-- LIVE:END -->
 
 ## 📊 GitHub Stats
