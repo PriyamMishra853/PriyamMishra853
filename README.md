@@ -193,9 +193,8 @@ flowchart LR
 | 🔨 Shipped code to [**Snitch-MDI**](https://github.com/PriyamMishra853/Snitch-MDI) | <sub>10d ago</sub> |
 | 🔨 Shipped code to [**xlr8**](https://github.com/Unfilteredengineers123/xlr8) | <sub>28d ago</sub> |
 | 🔨 Shipped code to [**RURALAI-**](https://github.com/PriyamMishra853/RURALAI-) | <sub>28d ago</sub> |
-| 🔨 Shipped code to [**deds-exam**](https://github.com/PriyamMishra853/deds-exam) | <sub>31d ago</sub> |
 
-<sub>🤖 This section updates itself every 6 hours · last sync 19 Dec 2026, 16:53 UTC</sub>
+<sub>🤖 This section updates itself every 6 hours · last sync 19 Dec 2026, 21:08 UTC</sub>
 <!-- LIVE:END -->
 
 ## 📊 GitHub Stats
