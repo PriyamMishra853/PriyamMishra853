@@ -191,10 +191,8 @@ flowchart LR
 | 🔨 Shipped code to [**kaya-ps1-**](https://github.com/PriyamMishra853/kaya-ps1-) | <sub>5d ago</sub> |
 | 🔨 Shipped code to [**codeastra**](https://github.com/Ashish42-droid/codeastra) | <sub>7d ago</sub> |
 | 🔨 Shipped code to [**Snitch-MDI**](https://github.com/PriyamMishra853/Snitch-MDI) | <sub>12d ago</sub> |
-| 🔨 Shipped code to [**xlr8**](https://github.com/Unfilteredengineers123/xlr8) | <sub>30d ago</sub> |
-| 🔨 Shipped code to [**RURALAI-**](https://github.com/PriyamMishra853/RURALAI-) | <sub>30d ago</sub> |
 
-<sub>🤖 This section updates itself every 6 hours · last sync 21 Dec 2026, 14:52 UTC</sub>
+<sub>🤖 This section updates itself every 6 hours · last sync 22 Dec 2026, 00:21 UTC</sub>
 <!-- LIVE:END -->
 
 ## 📊 GitHub Stats
