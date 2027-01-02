@@ -188,14 +188,14 @@ flowchart LR
 <!-- LIVE:START -->
 | What I've been up to | When |
 |:--|--:|
-| 🔨 Shipped code to [**3D-BRAINSTROM**](https://github.com/PriyamMishra853/3D-BRAINSTROM) | <sub>2d ago</sub> |
+| 🔨 Shipped code to [**3D-BRAINSTROM**](https://github.com/PriyamMishra853/3D-BRAINSTROM) | <sub>3d ago</sub> |
 | 🔨 Shipped code to [**pmx**](https://github.com/PriyamMishra853/pmx) | <sub>4d ago</sub> |
 | 🔨 Shipped code to [**3D-ZENIGMA**](https://github.com/PriyamMishra853/3D-ZENIGMA) | <sub>3d ago</sub> |
-| 🔨 Shipped code to [**kaya-ps1-**](https://github.com/PriyamMishra853/kaya-ps1-) | <sub>16d ago</sub> |
+| 🔨 Shipped code to [**kaya-ps1-**](https://github.com/PriyamMishra853/kaya-ps1-) | <sub>17d ago</sub> |
 | 🔨 Shipped code to [**codeastra**](https://github.com/Ashish42-droid/codeastra) | <sub>18d ago</sub> |
-| 🔨 Shipped code to [**Snitch-MDI**](https://github.com/PriyamMishra853/Snitch-MDI) | <sub>23d ago</sub> |
+| 🔨 Shipped code to [**Snitch-MDI**](https://github.com/PriyamMishra853/Snitch-MDI) | <sub>24d ago</sub> |
 
-<sub>🤖 This section updates itself every 6 hours · last sync 02 Jan 2027, 05:49 UTC</sub>
+<sub>🤖 This section updates itself every 6 hours · last sync 02 Jan 2027, 13:27 UTC</sub>
 <!-- LIVE:END -->
 
 ## 📊 GitHub Stats
